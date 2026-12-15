@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Froggy and Jumper Explore the World</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Quicksand:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="gate"><img src="globe.png" alt=""><div id="who"><button data-w="Froggy">Froggy</button><button data-w="Jumper">Jumper</button></div><input id="pw" type="password" autocomplete="off" autofocus></div>
+<div id="app" hidden>
+  <header><img src="globe.png" alt=""><span id="docname">Froggy and Jumper Explore the World</span><span id="presence"></span><button id="theme">Dark</button></header>
+  <div id="ribbon">
+    <button data-c="undo">Undo</button><button data-c="redo">Redo</button><i></i>
+    <select data-c="fontName"><option>Fraunces</option><option>Quicksand</option><option>Courier Prime</option><option>Georgia</option><option>Arial</option></select>
+    <select data-c="fontSize"><option value="1">8</option><option value="2">10</option><option value="3" selected>12</option><option value="4">14</option><option value="5">18</option><option value="6">24</option><option value="7">36</option></select><i></i>
+    <button data-c="bold"><b>B</b></button><button data-c="italic"><em>I</em></button><button data-c="underline"><u>U</u></button><button data-c="strikeThrough"><s>S</s></button>
+    <label>Text <input type="color" data-c="foreColor" value="#45404f"></label>
+    <label>Highlight <input type="color" data-c="hiliteColor" value="#f1dca4"></label><i></i>
+    <button data-c="justifyLeft">Left</button><button data-c="justifyCenter">Center</button><button data-c="justifyRight">Right</button><i></i>
+    <button data-c="insertUnorderedList">Bullets</button><button data-c="insertOrderedList">Numbers</button><button data-c="check">Checklist</button><i></i>
+    <button data-c="removeFormat">Clear</button>
+  </div>
+  <main><nav id="tabs"></nav><div id="page"><div id="cursors"></div><div id="editor" contenteditable="true"></div></div></main>
+</div>
+<div id="puzzle" hidden><div id="board"></div></div>
+<script type="module" src="script.js"></script>
+</body>
+</html>
